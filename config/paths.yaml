@@ -1,0 +1,129 @@
+# Relative paths are resolved from TRIMED/script/.
+
+regions:
+  gm12878_test: region_selection/selections/{selection_name}.tsv
+
+reference:
+  hg19: ../Maps/hg19
+  gtf: ../Maps/gencode.v19.annotation.gtf.gz
+  blacklist: ../Maps/hg19-blacklist.v2.bed
+
+code:
+  metrics: analysis/metrics_f.py
+  loader: analysis/bed_loader_atac.py
+  parameter_registry: config/param_registry.json
+
+real_data:
+  healthy_jiang:
+    directory: ../datasets/illumina/healthy_jiang
+    pattern: EE*.hg19.frag.tsv.bgz
+    format: tabix
+    expected_files: 32
+
+  healthy_snyder_bh01:
+    path: ../datasets/illumina/healthy_snyder/EE86217.hg19.frag.tsv.bgz
+    format: tabix
+
+  liver_jiang:
+    directory: ../datasets/illumina/liver_jiang
+    pattern: EE*.frag.tsv.bgz
+    format: tabix
+    expected_files: 22
+
+  prostate_snyder:
+    format: bed_gz
+    files:
+      Prostate_38: ../datasets/illumina/prostate_snyder/SRR2130038_nucleosomes.bed.gz
+      Prostate_12: ../datasets/illumina/prostate_snyder/SRR2130012_nucleosomes.bed.gz
+      Prostate_25: ../datasets/illumina/prostate_snyder/SRR2130025_nucleosomes.bed.gz
+
+simulations:
+  nonmixture: sim_frags/{experiment_id}/{parameter_set}
+
+  baseline_no_precut: sim_frags_baseline/{experiment_id}/{baseline_parameter_set}/baseline_no_precut
+
+  baseline_precut: sim_frags_baseline/{experiment_id}/{baseline_parameter_set}/baseline_precut
+
+  mixture: sim_frags_tissue/{tissue}/{experiment_id}/{parameter_set}
+
+results:
+  root: results/{experiment_id}
+  real_fragments: results/{experiment_id}/real_target_regions
+  nonmixture: results/{experiment_id}/nonmixture
+  baseline_comparison: results/{experiment_id}/baselines_vs_healthy
+  mixture_analysis: results/{experiment_id}/mixture
+  real_cancer_analysis: results/{experiment_id}/real_cancer
+  figures: results/{experiment_id}/figures
+
+region_selection:
+  root: region_selection
+
+  datasets:
+    GM12878:
+      expression:
+        path: ../Maps/ENCFF992YZP_rna_paired.tsv
+        id_column: gene_id
+        id_type: gene_id
+        value_column: TPM
+        value_tokens: null
+        units: TPM
+
+      mnase:
+        assembly: hg19
+        source: mnase_blood
+
+    liver:
+      expression:
+        path: ../Maps/ENCFF269HNO_rna_liver.tsv
+        id_column: gene_id
+        id_type: gene_id
+        value_column: TPM
+        value_tokens: null
+        units: TPM
+
+      mnase:
+        assembly: hg19
+        assembly_confirmed_from_source: true
+        source: mnase_liver
+
+    prostate:
+      expression:
+        path: ../Maps/GSE214212_genes_expression_table.txt.gz
+        id_column: null
+        id_type: gene_id
+        value_column: null
+        value_tokens:
+          - GSM6601088
+          - CHD6 sh1-1
+        units: null
+
+      mnase:
+        assembly: hg19
+        source: mnase_prostate
+
+track_sources:
+  mnase_blood:
+    path: ../Maps/wgEncodeSydhNsomeGm12878Sig.bigWig
+    kind: mnase
+    format: bigwig
+
+  mnase_liver:
+    path: ../Maps/HepG2_MNase_nucleosome_dyads.hg19.bed.gz
+    kind: mnase
+    format: dyad_bed
+    sigma_bp: 25.0
+
+  atac_blood:
+    path: ../Maps/ENCFF816ZFB.bigWig
+    kind: atac
+    format: bigwig
+
+  atac_liver:
+    path: ../Maps/ENCFF797APU.bigWig
+    kind: atac
+    format: bigwig
+
+  mnase_prostate:
+    path: ../Maps/GSM6601109_Mnase-Seq_CHD6_sh1-1_15minus.bw
+    kind: mnase
+    format: bigwig
