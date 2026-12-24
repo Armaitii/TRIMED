@@ -1,8 +1,8 @@
 # Active experiment: GM12878/liver test mixture with param_1.
 
 main:
-  experiment_id: gm12878_liver_test_param_1
-  region_set: gm12878_test
+  experiment_id: gm12878_all_param_1
+  region_set: gm12878_all
   parameter_set: param_1
 
   tissue: liver
@@ -25,14 +25,14 @@ region_selection:
   # Three expression groups × three GC groups × five regions = 45.
   n_per_cell: 5
   selection_seed: 42
-  selection_name: GM12878_terciles_test_5_per_cell
+  selection_name: GM12878_all_usable_tss.tsv
 
   min_valid_fraction: 0.98
   flat_max_range: 0.0
   require_nonnegative: true
 
 runner:
-  nonmixture_replicates: 5
+  nonmixture_replicates: 2
   mixture_replicates: 2
   baseline_replicates: 1
 
@@ -93,7 +93,7 @@ runner:
 analysis:
   tpm_column: TPM_GM12878
   tissue_label: "GM12878 · MNase"
-  real_reference: jiang_pooled
+  real_reference: healthy_primary_pooled
 
 real_datasets:
   healthy_primary:
@@ -103,11 +103,11 @@ real_datasets:
 
   healthy_supplementary:
     source: healthy_snyder_bh01
-    enabled: true
+    enabled: false
 
   cancer:
     source: liver_jiang
-    expected_files: 26
+    expected_files: 22
     combine: pooled
     tissue: liver
 
@@ -123,7 +123,7 @@ baseline_comparison:
   healthy_reference: healthy_primary
   supplementary_reference: healthy_supplementary
 
-  minimum_fragments_per_region: 50
+  minimum_fragments_per_region: 10
 
   fragment_length_bp:
     - 0
@@ -155,7 +155,7 @@ real_comparison:
     - 100
 
   mixture_replicate: 0
-  minimum_fragments_per_region: 50
+  minimum_fragments_per_region: 10
   maximum_fragments_per_region: null
 
   expected_mixture_tissue: liver
