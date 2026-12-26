@@ -1,0 +1,145 @@
+{
+  "blacklist": {
+    "mtime_ns": 1542121304000000000,
+    "path": "/mnt/g/thesis/TRIMED/Maps/hg19-blacklist.v2.bed",
+    "size": 34914
+  },
+  "coordinates": "0-based half-open; TSS base is 0-based",
+  "created_utc": "2026-12-23T13:37:23.069653+00:00",
+  "funnel": {
+    "after_blacklist": 19004,
+    "after_chromosome_bounds": 19377,
+    "after_sequence_filter": 18992,
+    "after_shared_tss_collapse": 19377,
+    "after_tss_spacing": 16602,
+    "protein_coding_genes": 19430
+  },
+  "genome_build": "hg19",
+  "genome_dir": "/mnt/g/thesis/TRIMED/Maps/hg19",
+  "genome_files": [
+    {
+      "mtime_ns": 1237564693000000000,
+      "path": "/mnt/g/thesis/TRIMED/Maps/hg19/chr1.fa.gz",
+      "size": 73773666
+    },
+    {
+      "mtime_ns": 1237564842000000000,
+      "path": "/mnt/g/thesis/TRIMED/Maps/hg19/chr10.fa.gz",
+      "size": 43026389
+    },
+    {
+      "mtime_ns": 1237564853000000000,
+      "path": "/mnt/g/thesis/TRIMED/Maps/hg19/chr11.fa.gz",
+      "size": 42966674
+    },
+    {
+      "mtime_ns": 1237564865000000000,
+      "path": "/mnt/g/thesis/TRIMED/Maps/hg19/chr12.fa.gz",
+      "size": 42648875
+    },
+    {
+      "mtime_ns": 1237564875000000000,
+      "path": "/mnt/g/thesis/TRIMED/Maps/hg19/chr13.fa.gz",
+      "size": 31517348
+    },
+    {
+      "mtime_ns": 1237564884000000000,
+      "path": "/mnt/g/thesis/TRIMED/Maps/hg19/chr14.fa.gz",
+      "size": 28970334
+    },
+    {
+      "mtime_ns": 1237564893000000000,
+      "path": "/mnt/g/thesis/TRIMED/Maps/hg19/chr15.fa.gz",
+      "size": 26828094
+    },
+    {
+      "mtime_ns": 1237564901000000000,
+      "path": "/mnt/g/thesis/TRIMED/Maps/hg19/chr16.fa.gz",
+      "size": 25667827
+    },
+    {
+      "mtime_ns": 1237564909000000000,
+      "path": "/mnt/g/thesis/TRIMED/Maps/hg19/chr17.fa.gz",
+      "size": 25139792
+    },
+    {
+      "mtime_ns": 1237564915000000000,
+      "path": "/mnt/g/thesis/TRIMED/Maps/hg19/chr18.fa.gz",
+      "size": 24574571
+    },
+    {
+      "mtime_ns": 1237564932000000000,
+      "path": "/mnt/g/thesis/TRIMED/Maps/hg19/chr19.fa.gz",
+      "size": 17606811
+    },
+    {
+      "mtime_ns": 1237564713000000000,
+      "path": "/mnt/g/thesis/TRIMED/Maps/hg19/chr2.fa.gz",
+      "size": 78240395
+    },
+    {
+      "mtime_ns": 1237564921000000000,
+      "path": "/mnt/g/thesis/TRIMED/Maps/hg19/chr20.fa.gz",
+      "size": 19513342
+    },
+    {
+      "mtime_ns": 1237564942000000000,
+      "path": "/mnt/g/thesis/TRIMED/Maps/hg19/chr21.fa.gz",
+      "size": 11549785
+    },
+    {
+      "mtime_ns": 1237564937000000000,
+      "path": "/mnt/g/thesis/TRIMED/Maps/hg19/chr22.fa.gz",
+      "size": 11327826
+    },
+    {
+      "mtime_ns": 1237564732000000000,
+      "path": "/mnt/g/thesis/TRIMED/Maps/hg19/chr3.fa.gz",
+      "size": 64033758
+    },
+    {
+      "mtime_ns": 1778399110000000000,
+      "path": "/mnt/g/thesis/TRIMED/Maps/hg19/chr4.fa.gz",
+      "size": 61700369
+    },
+    {
+      "mtime_ns": 1237564763000000000,
+      "path": "/mnt/g/thesis/TRIMED/Maps/hg19/chr5.fa.gz",
+      "size": 58378199
+    },
+    {
+      "mtime_ns": 1237564778000000000,
+      "path": "/mnt/g/thesis/TRIMED/Maps/hg19/chr6.fa.gz",
+      "size": 54997756
+    },
+    {
+      "mtime_ns": 1237564792000000000,
+      "path": "/mnt/g/thesis/TRIMED/Maps/hg19/chr7.fa.gz",
+      "size": 50667196
+    },
+    {
+      "mtime_ns": 1237564818000000000,
+      "path": "/mnt/g/thesis/TRIMED/Maps/hg19/chr8.fa.gz",
+      "size": 46889258
+    },
+    {
+      "mtime_ns": 1237564830000000000,
+      "path": "/mnt/g/thesis/TRIMED/Maps/hg19/chr9.fa.gz",
+      "size": 39464200
+    }
+  ],
+  "gtf": {
+    "mtime_ns": 1769855667440207900,
+    "path": "/mnt/g/thesis/TRIMED/Maps/gencode.v19.annotation.gtf.gz",
+    "size": 37991892
+  },
+  "master_sha256": "91d57359849fe3afec73d9f3e190f48864c2dd53c246bf94a7a0aa54c737d4c1",
+  "minimum_spacing": 5000,
+  "region_length": 4001,
+  "sequence_exclusions": {
+    "ambiguous_sequence": 12,
+    "truncated_sequence": 0
+  },
+  "spacing_seed": 42,
+  "tss_window": 2000
+}

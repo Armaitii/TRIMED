@@ -1,0 +1,388 @@
+{
+  "annotation_sources": [
+    {
+      "column": "TPM_GM12878",
+      "sha256": "9dbdd15e442b174fed3bbb3d01f12e5609a8aba7e5a686f3f09bf3d3a476ed46",
+      "table": "annotations/GM12878_expression.tsv"
+    },
+    {
+      "column": "mnase_qc_gm12878",
+      "sha256": "3f177b8c17a1a5ed3910f9da8540fafa7ac20b34e94d28ff435889f82ce64529",
+      "table": "annotations/GM12878_mnase_qc.tsv"
+    }
+  ],
+  "created_utc": "2026-12-24T15:34:30.771172+00:00",
+  "dataset": "GM12878",
+  "eligible_count": 10091,
+  "expression_tercile_cuts": [
+    0.08,
+    11.77
+  ],
+  "filter_funnel": {
+    "master_after_blacklist": 19004,
+    "master_after_chromosome_bounds": 19377,
+    "master_after_sequence_filter": 18992,
+    "master_after_shared_tss_collapse": 19377,
+    "master_after_tss_spacing": 16602,
+    "master_protein_coding_genes": 19430,
+    "master_total": 16602,
+    "passed_mnase_qc": 10091,
+    "selected_usable": 10091,
+    "valid_nonnegative_tpm": 16602
+  },
+  "gc_tercile_cuts": [
+    0.4708822794301425,
+    0.5435307839706738
+  ],
+  "grouping_population": "all master TSS regions passing all master filters, finite nonnegative TPM, and passing MNase QC",
+  "healthy_jiang_fragment_summary": {
+    "by_expr_gc_stratum": [
+      {
+        "expr_stratum": "high",
+        "frac_ge_floor": 1.0,
+        "gc_stratum": "high",
+        "max": 1621,
+        "mean": 938.21,
+        "median": 917.0,
+        "min": 336,
+        "n_ge_floor": 1237,
+        "n_regions": 1237,
+        "n_zero": 0,
+        "p25": 793.0,
+        "p75": 1062.0,
+        "total_fragments": 1160566
+      },
+      {
+        "expr_stratum": "high",
+        "frac_ge_floor": 1.0,
+        "gc_stratum": "low",
+        "max": 2361,
+        "mean": 1277.4,
+        "median": 1230.0,
+        "min": 655,
+        "n_ge_floor": 829,
+        "n_regions": 829,
+        "n_zero": 0,
+        "p25": 1126.0,
+        "p75": 1374.0,
+        "total_fragments": 1058962
+      },
+      {
+        "expr_stratum": "high",
+        "frac_ge_floor": 1.0,
+        "gc_stratum": "mid",
+        "max": 1763,
+        "mean": 1090.6,
+        "median": 1079.0,
+        "min": 477,
+        "n_ge_floor": 1297,
+        "n_regions": 1297,
+        "n_zero": 0,
+        "p25": 968.0,
+        "p75": 1192.0,
+        "total_fragments": 1414509
+      },
+      {
+        "expr_stratum": "low",
+        "frac_ge_floor": 1.0,
+        "gc_stratum": "high",
+        "max": 2824,
+        "mean": 1303.52,
+        "median": 1319.5,
+        "min": 685,
+        "n_ge_floor": 996,
+        "n_regions": 996,
+        "n_zero": 0,
+        "p25": 1182.0,
+        "p75": 1432.0,
+        "total_fragments": 1298302
+      },
+      {
+        "expr_stratum": "low",
+        "frac_ge_floor": 1.0,
+        "gc_stratum": "low",
+        "max": 3346,
+        "mean": 1669.03,
+        "median": 1690.0,
+        "min": 466,
+        "n_ge_floor": 1455,
+        "n_regions": 1455,
+        "n_zero": 0,
+        "p25": 1597.5,
+        "p75": 1770.0,
+        "total_fragments": 2428438
+      },
+      {
+        "expr_stratum": "low",
+        "frac_ge_floor": 1.0,
+        "gc_stratum": "mid",
+        "max": 3338,
+        "mean": 1497.85,
+        "median": 1519.0,
+        "min": 911,
+        "n_ge_floor": 919,
+        "n_regions": 919,
+        "n_zero": 0,
+        "p25": 1390.0,
+        "p75": 1614.0,
+        "total_fragments": 1376527
+      },
+      {
+        "expr_stratum": "mid",
+        "frac_ge_floor": 1.0,
+        "gc_stratum": "high",
+        "max": 2911,
+        "mean": 1122.32,
+        "median": 1125.0,
+        "min": 493,
+        "n_ge_floor": 1131,
+        "n_regions": 1131,
+        "n_zero": 0,
+        "p25": 960.0,
+        "p75": 1285.5,
+        "total_fragments": 1269341
+      },
+      {
+        "expr_stratum": "mid",
+        "frac_ge_floor": 1.0,
+        "gc_stratum": "low",
+        "max": 2043,
+        "mean": 1461.12,
+        "median": 1480.0,
+        "min": 760,
+        "n_ge_floor": 1083,
+        "n_regions": 1083,
+        "n_zero": 0,
+        "p25": 1252.5,
+        "p75": 1668.5,
+        "total_fragments": 1582389
+      },
+      {
+        "expr_stratum": "mid",
+        "frac_ge_floor": 1.0,
+        "gc_stratum": "mid",
+        "max": 5894,
+        "mean": 1250.22,
+        "median": 1229.0,
+        "min": 440,
+        "n_ge_floor": 1144,
+        "n_regions": 1144,
+        "n_zero": 0,
+        "p25": 1082.0,
+        "p75": 1414.0,
+        "total_fragments": 1430254
+      }
+    ],
+    "by_expr_stratum": [
+      {
+        "expr_stratum": "low",
+        "frac_ge_floor": 1.0,
+        "max": 3346,
+        "mean": 1514.32,
+        "median": 1546.5,
+        "min": 466,
+        "n_ge_floor": 3370,
+        "n_regions": 3370,
+        "n_zero": 0,
+        "p25": 1362.0,
+        "p75": 1690.0,
+        "total_fragments": 5103267
+      },
+      {
+        "expr_stratum": "mid",
+        "frac_ge_floor": 1.0,
+        "max": 5894,
+        "mean": 1275.16,
+        "median": 1252.0,
+        "min": 440,
+        "n_ge_floor": 3358,
+        "n_regions": 3358,
+        "n_zero": 0,
+        "p25": 1086.0,
+        "p75": 1469.0,
+        "total_fragments": 4281984
+      },
+      {
+        "expr_stratum": "high",
+        "frac_ge_floor": 1.0,
+        "max": 2361,
+        "mean": 1080.59,
+        "median": 1069.0,
+        "min": 336,
+        "n_ge_floor": 3363,
+        "n_regions": 3363,
+        "n_zero": 0,
+        "p25": 915.0,
+        "p75": 1215.0,
+        "total_fragments": 3634037
+      }
+    ],
+    "by_gc_stratum": [
+      {
+        "frac_ge_floor": 1.0,
+        "gc_stratum": "low",
+        "max": 3346,
+        "mean": 1505.73,
+        "median": 1574.0,
+        "min": 466,
+        "n_ge_floor": 3367,
+        "n_regions": 3367,
+        "n_zero": 0,
+        "p25": 1276.0,
+        "p75": 1715.0,
+        "total_fragments": 5069789
+      },
+      {
+        "frac_ge_floor": 1.0,
+        "gc_stratum": "mid",
+        "max": 5894,
+        "mean": 1256.34,
+        "median": 1223.0,
+        "min": 440,
+        "n_ge_floor": 3360,
+        "n_regions": 3360,
+        "n_zero": 0,
+        "p25": 1058.0,
+        "p75": 1464.0,
+        "total_fragments": 4221290
+      },
+      {
+        "frac_ge_floor": 1.0,
+        "gc_stratum": "high",
+        "max": 2911,
+        "mean": 1108.27,
+        "median": 1107.5,
+        "min": 336,
+        "n_ge_floor": 3364,
+        "n_regions": 3364,
+        "n_zero": 0,
+        "p25": 907.75,
+        "p75": 1310.0,
+        "total_fragments": 3728209
+      }
+    ],
+    "overall": {
+      "floor_threshold": 50,
+      "frac_ge_1": 1.0,
+      "frac_ge_floor": 1.0,
+      "frac_lt_floor": 0.0,
+      "frac_zero": 0.0,
+      "iqr": 473.0,
+      "max": 5894,
+      "mean": 1290.1880883956,
+      "median": 1272.0,
+      "min": 336,
+      "n_ge_1": 10091,
+      "n_ge_100": 10091,
+      "n_ge_1000": 8220,
+      "n_ge_500": 10077,
+      "n_ge_floor": 10091,
+      "n_lt_floor": 0,
+      "n_regions": 10091,
+      "n_zero": 0,
+      "p05": 800.0,
+      "p25": 1064.0,
+      "p75": 1537.0,
+      "p95": 1774.0,
+      "sd": 310.03419565995597,
+      "total_fragments": 13019288
+    },
+    "thresholds": [
+      {
+        "fraction_of_regions": 1.0,
+        "min_fragments": 0,
+        "n_regions": 10091
+      },
+      {
+        "fraction_of_regions": 1.0,
+        "min_fragments": 1,
+        "n_regions": 10091
+      },
+      {
+        "fraction_of_regions": 1.0,
+        "min_fragments": 10,
+        "n_regions": 10091
+      },
+      {
+        "fraction_of_regions": 1.0,
+        "min_fragments": 50,
+        "n_regions": 10091
+      },
+      {
+        "fraction_of_regions": 1.0,
+        "min_fragments": 100,
+        "n_regions": 10091
+      },
+      {
+        "fraction_of_regions": 1.0,
+        "min_fragments": 250,
+        "n_regions": 10091
+      },
+      {
+        "fraction_of_regions": 0.9986126251114855,
+        "min_fragments": 500,
+        "n_regions": 10077
+      },
+      {
+        "fraction_of_regions": 0.814587255970667,
+        "min_fragments": 1000,
+        "n_regions": 8220
+      }
+    ]
+  },
+  "healthy_jiang_source": {
+    "coordinates": "0-based half-open",
+    "directory": "/mnt/g/thesis/TRIMED/datasets/illumina/healthy_jiang",
+    "expected_files": 32,
+    "files": [
+      "EE85756.hg19.frag.tsv.bgz",
+      "EE85757.hg19.frag.tsv.bgz",
+      "EE85770.hg19.frag.tsv.bgz",
+      "EE85775.hg19.frag.tsv.bgz",
+      "EE85784.hg19.frag.tsv.bgz",
+      "EE85787.hg19.frag.tsv.bgz",
+      "EE85791.hg19.frag.tsv.bgz",
+      "EE85795.hg19.frag.tsv.bgz",
+      "EE85816.hg19.frag.tsv.bgz",
+      "EE85830.hg19.frag.tsv.bgz",
+      "EE85842.hg19.frag.tsv.bgz",
+      "EE85854.hg19.frag.tsv.bgz",
+      "EE85860.hg19.frag.tsv.bgz",
+      "EE85861.hg19.frag.tsv.bgz",
+      "EE85878.hg19.frag.tsv.bgz",
+      "EE85898.hg19.frag.tsv.bgz",
+      "EE85904.hg19.frag.tsv.bgz",
+      "EE85905.hg19.frag.tsv.bgz",
+      "EE85908.hg19.frag.tsv.bgz",
+      "EE85918.hg19.frag.tsv.bgz",
+      "EE85928.hg19.frag.tsv.bgz",
+      "EE85936.hg19.frag.tsv.bgz",
+      "EE85937.hg19.frag.tsv.bgz",
+      "EE85941.hg19.frag.tsv.bgz",
+      "EE85959.hg19.frag.tsv.bgz",
+      "EE85963.hg19.frag.tsv.bgz",
+      "EE85970.hg19.frag.tsv.bgz",
+      "EE85971.hg19.frag.tsv.bgz",
+      "EE85980.hg19.frag.tsv.bgz",
+      "EE85985.hg19.frag.tsv.bgz",
+      "EE85987.hg19.frag.tsv.bgz",
+      "EE85988.hg19.frag.tsv.bgz"
+    ],
+    "format": "tabix",
+    "fragment_length_filter": null,
+    "n_files": 32,
+    "overlap_rule": "any_overlap",
+    "pattern": "EE*.hg19.frag.tsv.bgz",
+    "source_key": "healthy_jiang",
+    "status": "computed",
+    "total_overlapping_fragments_in_selected": 13019288,
+    "total_region_fragment_pairs": 13019288
+  },
+  "master_sha256": "91d57359849fe3afec73d9f3e190f48864c2dd53c246bf94a7a0aa54c737d4c1",
+  "n_healthy_jiang_computed": true,
+  "n_selected": 10091,
+  "selection_kind": "all_usable_tss_regions_with_healthy_jiang_counts",
+  "selection_mode": "all_usable",
+  "selection_sha256": "cb2dcb907cb6789098bc7e34be9c65457d5fd828379d80ca35fb8fe7ee8cd215",
+  "tie_policy": "equal values kept together; boundaries assigned to lower bin"
+}

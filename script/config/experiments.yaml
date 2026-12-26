@@ -1,8 +1,8 @@
 # Active experiment: GM12878/liver test mixture with param_1.
 
 main:
-  experiment_id: gm12878_all_param_1
-  region_set: gm12878_all
+  experiment_id: gm12878_high_expr
+  region_set: gm12878_high_expr
   parameter_set: param_1
 
   tissue: liver
@@ -25,7 +25,7 @@ region_selection:
   # Three expression groups × three GC groups × five regions = 45.
   n_per_cell: 5
   selection_seed: 42
-  selection_name: GM12878_all_usable_tss.tsv
+  selection_name: GM12878_high_expr_300
 
   min_valid_fraction: 0.98
   flat_max_range: 0.0
@@ -34,7 +34,7 @@ region_selection:
 runner:
   nonmixture_replicates: 2
   mixture_replicates: 2
-  baseline_replicates: 1
+  baseline_replicates: 2
 
   # Percentage contributed by the configured tissue source:
   # 0 = GM12878 only; 100 = liver only.
@@ -66,9 +66,9 @@ runner:
     - 2.0
 
   apoptosis_levels:
+    - 0.25
     - 0.5
     - 0.75
-    - 1.0
 
   n_imm: 1
   baseline_prior_count: 1

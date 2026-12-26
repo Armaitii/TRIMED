@@ -1,0 +1,27 @@
+{
+  "annotations": [
+    {
+      "column": "TPM_GM12878",
+      "sha256": "9dbdd15e442b174fed3bbb3d01f12e5609a8aba7e5a686f3f09bf3d3a476ed46",
+      "table": "annotations/GM12878_expression.tsv"
+    },
+    {
+      "column": "mnase_qc_gm12878",
+      "sha256": "3f177b8c17a1a5ed3910f9da8540fafa7ac20b34e94d28ff435889f82ce64529",
+      "table": "annotations/GM12878_mnase_qc.tsv"
+    },
+    {
+      "column": "TPM_liver",
+      "sha256": "c4f220f6e797685168ff671ee412af8e61b72c393f62ed9c0ac5d9b1f0d02dc5",
+      "table": "annotations/liver_expression.tsv"
+    },
+    {
+      "column": "mnase_qc_liver",
+      "sha256": "73f202f451443b24c522a7ff6289b4f593646cdf2e6096f80dd1a8ba87f4b3ce",
+      "table": "annotations/liver_mnase_qc.tsv"
+    }
+  ],
+  "created_utc": "2026-12-24T18:47:03.685466+00:00",
+  "master_sha256": "91d57359849fe3afec73d9f3e190f48864c2dd53c246bf94a7a0aa54c737d4c1",
+  "table_sha256": "48531a3452a58e8a062a3ae6accfd42ce0a79378a0ae65e8ebc0d4f58bfd25a4"
+}

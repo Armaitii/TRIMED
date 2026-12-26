@@ -1,0 +1,37 @@
+{
+  "created_utc": "2026-12-24T18:45:15.745926+00:00",
+  "identity": {
+    "config": {
+      "id_column": "gene_id",
+      "id_type": "gene_id",
+      "path": "../Maps/ENCFF269HNO_rna_liver.tsv",
+      "units": "TPM",
+      "value_column": "TPM",
+      "value_tokens": null
+    },
+    "dataset": "liver",
+    "kind": "expression",
+    "master_sha256": "91d57359849fe3afec73d9f3e190f48864c2dd53c246bf94a7a0aa54c737d4c1",
+    "source_file": {
+      "mtime_ns": 1785922309167564700,
+      "path": "/mnt/g/thesis/TRIMED/Maps/ENCFF269HNO_rna_liver.tsv",
+      "size": 9540390
+    }
+  },
+  "report": {
+    "ambiguous_master_gene_symbols": 0,
+    "id_type": "gene_id",
+    "input_units": "TPM",
+    "n_matched_valid": 16602,
+    "n_missing_or_unmatched": 0,
+    "source_file": {
+      "mtime_ns": 1785922309167564700,
+      "path": "/mnt/g/thesis/TRIMED/Maps/ENCFF269HNO_rna_liver.tsv",
+      "size": 9540390
+    },
+    "source_id_column": "gene_id",
+    "source_invalid_or_missing": 0,
+    "source_value_column": "TPM"
+  },
+  "table_sha256": "c4f220f6e797685168ff671ee412af8e61b72c393f62ed9c0ac5d9b1f0d02dc5"
+}

@@ -1,0 +1,49 @@
+{
+  "annotation_sources": [
+    {
+      "column": "TPM_GM12878",
+      "sha256": "9dbdd15e442b174fed3bbb3d01f12e5609a8aba7e5a686f3f09bf3d3a476ed46",
+      "table": "annotations/GM12878_expression.tsv"
+    },
+    {
+      "column": "mnase_qc_gm12878",
+      "sha256": "3f177b8c17a1a5ed3910f9da8540fafa7ac20b34e94d28ff435889f82ce64529",
+      "table": "annotations/GM12878_mnase_qc.tsv"
+    },
+    {
+      "column": "TPM_liver",
+      "sha256": "c4f220f6e797685168ff671ee412af8e61b72c393f62ed9c0ac5d9b1f0d02dc5",
+      "table": "annotations/liver_expression.tsv"
+    },
+    {
+      "column": "mnase_qc_liver",
+      "sha256": "73f202f451443b24c522a7ff6289b4f593646cdf2e6096f80dd1a8ba87f4b3ce",
+      "table": "annotations/liver_mnase_qc.tsv"
+    }
+  ],
+  "created_utc": "2026-12-25T10:37:13.354319+00:00",
+  "dataset": "GM12878",
+  "expression_tercile_cuts_all_usable": [
+    0.08,
+    11.77
+  ],
+  "gc_cuts_within_high_pool": [
+    0.4871282179455136,
+    0.5504457219028576
+  ],
+  "grouping_population": "usable GM12878 regions in the high TPM_GM12878 tercile",
+  "high_pool_per_gc_group": {
+    "high": 1121,
+    "low": 1122,
+    "mid": 1120
+  },
+  "high_pool_size": 3363,
+  "master_sha256": "91d57359849fe3afec73d9f3e190f48864c2dd53c246bf94a7a0aa54c737d4c1",
+  "n_gc_groups": 3,
+  "n_per_gc_group": 100,
+  "n_selected": 300,
+  "seed": 42,
+  "selection_kind": "gm12878_high_expression_gc_groups",
+  "selection_sha256": "9c3cb202959bc0697055c79308f65d46ef7223f9458bea7378a935fb0b47468e",
+  "tie_policy": "equal GC values kept together; boundaries assigned to lower bin"
+}

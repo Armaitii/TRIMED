@@ -3,6 +3,8 @@
 regions:
   gm12878_test: region_selection/selections/{selection_name}.tsv
   gm12878_all: region_selection/selections/{selection_name}.tsv
+  gm12878_liver_silent: region_selection/selections/{selection_name}.tsv
+  gm12878_high_expr: region_selection/selections/{selection_name}.tsv
 
 reference:
   hg19: ../Maps/hg19

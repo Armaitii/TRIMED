@@ -139,7 +139,8 @@ class DNaseKernel:
             base_code = self._base_map[ord(base.upper())]
             is_base = (codes == base_code).astype(float)
             if kernel is not None:
-                is_base = np.convolve(is_base, kernel, mode='same')
+                _lo = (len(kernel) - 1) // 2
+                is_base = np.convolve(is_base, kernel, mode='full')[_lo:_lo + L]
             score += bias * is_base
 
         return score

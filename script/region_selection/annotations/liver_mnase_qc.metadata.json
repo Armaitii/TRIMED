@@ -1,0 +1,45 @@
+{
+  "created_utc": "2026-12-24T18:45:43.177058+00:00",
+  "identity": {
+    "config": {
+      "assembly": "hg19",
+      "assembly_confirmed_from_source": true,
+      "format": "dyad_bed",
+      "path": "../Maps/HepG2_MNase_nucleosome_dyads.hg19.bed.gz",
+      "sigma_bp": 25.0
+    },
+    "dataset": "liver",
+    "kind": "mnase_qc",
+    "master_sha256": "91d57359849fe3afec73d9f3e190f48864c2dd53c246bf94a7a0aa54c737d4c1",
+    "qc_settings": {
+      "flat_max_range": 0.0,
+      "min_valid_fraction": 0.98,
+      "require_nonnegative": true
+    },
+    "source_file": {
+      "mtime_ns": 1794247635394531000,
+      "path": "/mnt/g/thesis/TRIMED/Maps/HepG2_MNase_nucleosome_dyads.hg19.bed.gz",
+      "size": 82354006
+    }
+  },
+  "report": {
+    "assembly": "hg19",
+    "assembly_confirmed_from_source": true,
+    "failure_counts_can_overlap": {
+      "flat_signal": 49
+    },
+    "flat_max_range": 0.0,
+    "format": "dyad_bed",
+    "min_valid_fraction": 0.98,
+    "n_fail": 49,
+    "n_pass": 16553,
+    "require_nonnegative": true,
+    "sigma_bp": 25.0,
+    "source_file": {
+      "mtime_ns": 1794247635394531000,
+      "path": "/mnt/g/thesis/TRIMED/Maps/HepG2_MNase_nucleosome_dyads.hg19.bed.gz",
+      "size": 82354006
+    }
+  },
+  "table_sha256": "73f202f451443b24c522a7ff6289b4f593646cdf2e6096f80dd1a8ba87f4b3ce"
+}
